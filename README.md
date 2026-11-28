@@ -26,7 +26,8 @@ The app stays free. If you want to support it:
 - **1.4** (`v1.4`) drops the sound-migration code. The slider is logarithmic and saves when the finger lifts.
 - **1.4.9** (`v1.4.9`) keeps that behavior and replaces the icon with the dial that reads hour and beep.
 - **1.5** (`v1.5`) changes the Application ID to `dev.hourbeep`. It does not update over 1.4.x installs.
-- **1.6** (`v1.6`, current) adds a formal About dialog with developer name, features, and privacy.
+- **1.6** (`v1.6`) adds a formal About dialog with developer name, features, and privacy.
+- **1.6.1** (`v1.6.1`, current) removes the bottom hint text; details stay in About.
 
 The installable APK for each version is attached to that GitHub release. The private signing key is not in this repository. An APK you build and sign yourself will not update over a copy installed from the releases, unless you sign it with the same key.
 
@@ -43,4 +44,4 @@ The installable APK for each version is attached to that GitHub release. The pri
 
 There is no Gradle project. Use `build.sh` with the Android SDK (platform android-36 and build-tools 34.0.0).
 
-The script compiles resources, links them with Ogg and WAV left uncompressed, dexes with R8, then runs `zipalign`. It writes `unsigned.apk` (versionCode 2, versionName 1.6). Sign that file with your own key.
+The script compiles resources, links them with Ogg and WAV left uncompressed, dexes with R8, then runs `zipalign`. It writes `unsigned.apk` (versionCode 3, versionName 1.6.1). Sign that file with your own key.
