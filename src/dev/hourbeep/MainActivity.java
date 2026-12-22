@@ -19,6 +19,7 @@ package dev.hourbeep;
 
 import android.app.AlertDialog;
 import android.app.TimePickerDialog;
+import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
 import android.os.Build;
@@ -60,9 +61,15 @@ public class MainActivity extends android.app.Activity {
     private RadioGroup sounds;
 
     @Override
+    protected void attachBaseContext(Context newBase) {
+        super.attachBaseContext(LocaleHelper.wrap(newBase));
+    }
+
+    @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+        LocaleHelper.applyLayoutDirection(this);
         applyInsets();
         clock = findViewById(R.id.clock);
         next = findViewById(R.id.next);
@@ -145,6 +152,12 @@ public class MainActivity extends android.app.Activity {
             @Override
             public void onClick(View v) {
                 askBattery();
+            }
+        });
+        findViewById(R.id.language).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                showLanguage();
             }
         });
         findViewById(R.id.about).setOnClickListener(new View.OnClickListener() {
@@ -286,6 +299,46 @@ public class MainActivity extends android.app.Activity {
             return Prefs.SOUND_CASIO;
         }
         return Prefs.SOUND_BEEP_BEEP;
+    }
+
+    private void showLanguage() {
+        final String current = Prefs.language(this);
+        final String[] tags = new String[] {
+                Prefs.LANG_SYSTEM,
+                Prefs.LANG_EN,
+                Prefs.LANG_FA
+        };
+        final String[] labels = new String[] {
+                getString(R.string.language_system),
+                getString(R.string.language_en),
+                getString(R.string.language_fa)
+        };
+        int checked = 0;
+        for (int i = 0; i < tags.length; i++) {
+            if (tags[i].equals(current)) {
+                checked = i;
+                break;
+            }
+        }
+        new AlertDialog.Builder(this)
+                .setTitle(R.string.language_title)
+                .setSingleChoiceItems(labels, checked, new android.content.DialogInterface.OnClickListener() {
+                    @Override
+                    public void onClick(android.content.DialogInterface dialog, int which) {
+                        String chosen = tags[which];
+                        if (!chosen.equals(Prefs.language(MainActivity.this))) {
+                            Prefs.get(MainActivity.this).edit()
+                                    .putString(Prefs.LANGUAGE, chosen)
+                                    .apply();
+                            dialog.dismiss();
+                            recreate();
+                        } else {
+                            dialog.dismiss();
+                        }
+                    }
+                })
+                .setNegativeButton(android.R.string.cancel, null)
+                .show();
     }
 
     private void showAbout() {
