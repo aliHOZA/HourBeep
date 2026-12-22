@@ -20,14 +20,14 @@ The app stays free. If you want to support it:
 ## Screenshots
 
 <p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1xziEZL5RwJfdqGyMTh7puS9auTu_5M3U" width="128" alt="HourBeep logo" />
+  <img src="https://drive.google.com/uc?export=view&id=1amSyFok5xglKTnMPG6m1C136piiJyetX" width="160" alt="HourBeep logo — hour and beep on the dial" />
 </p>
 
 | Persian | English |
 | --- | --- |
-| <img src="https://drive.google.com/uc?export=view&id=1o_OYqNE2mnzoZjEUloVkVD7N1w43fetU" width="280" alt="HourBeep Persian" /> | <img src="https://drive.google.com/uc?export=view&id=1gV2aeHpJh2qIUQTr7KVe7ZMhivnBQ3rj" width="280" alt="HourBeep English" /> |
+| <img src="https://drive.google.com/uc?export=view&id=19u37lCcYdKLtc4Vh9hNrIl2DpfKcbmxs" width="280" alt="HourBeep Persian" /> | <img src="https://drive.google.com/uc?export=view&id=1jL90J1TCVCLvZamPgTaa3PxkzJp3l3NX" width="280" alt="HourBeep English" /> |
 
-Files also live under `screenshots/` once you add the PNGs from the [Screenshots Drive folder](https://drive.google.com/drive/folders/1cfwK4oaoEpgMf5wloBIZ5Wy8q7SoGJyt).
+Branded assets (logo with **hour** / **beep** on the dial, screenshots, promo) are in the [Screenshots Drive folder](https://drive.google.com/drive/folders/1cfwK4oaoEpgMf5wloBIZ5Wy8q7SoGJyt).
 
 ## Versions
 
