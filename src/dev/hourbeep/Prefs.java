@@ -28,6 +28,12 @@ final class Prefs {
     static final String END = "end";
     static final String SOUND = "sound";
     static final String VOLUME = "volume";
+    static final String LANGUAGE = "language";
+
+    /** Empty = follow system. */
+    static final String LANG_SYSTEM = "";
+    static final String LANG_EN = "en";
+    static final String LANG_FA = "fa";
 
     static final String SOUND_SOFT = "soft";
     static final String SOUND_BEEP_BEEP = "beep_beep";
@@ -58,6 +64,12 @@ final class Prefs {
 
     static int volume(Context context) {
         return get(context).getInt(VOLUME, 100);
+    }
+
+    /** @return language tag, or empty string for system default */
+    static String language(Context context) {
+        String value = get(context).getString(LANGUAGE, LANG_SYSTEM);
+        return value == null ? LANG_SYSTEM : value;
     }
 
     static String sound(Context context) {

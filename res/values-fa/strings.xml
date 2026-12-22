@@ -1,22 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">بوق ساعت</string>
-    <string name="chime_switch">بوق در راس هر ساعت</string>
-    <string name="quiet_switch">ساعت سکوت</string>
+    <string name="app_name">زنگ ساعت</string>
+    <string name="chime_switch">زنگ در رأس هر ساعت</string>
+    <string name="quiet_switch">ساعات سکوت</string>
     <string name="from">از</string>
     <string name="until">تا</string>
     <string name="test">آزمایش صدا</string>
-    <string name="next_off">بوق خاموش است</string>
-    <string name="next_at">بوق بعدی: %1$s</string>
-    <string name="exact_off">زنگ دقیق مسدود است. برای اجازه دادن لمس کنید، وگرنه بوق ممکن است دیر پخش شود.</string>
+    <string name="next_off">زنگ خاموش است</string>
+    <string name="next_at">زنگ بعدی: %1$s</string>
+    <string name="exact_off">زنگ دقیق مسدود است. برای اجازه دادن لمس کنید، وگرنه زنگ ممکن است دیر پخش شود.</string>
     <string name="sound">صدا</string>
     <string name="sound_soft">نرم</string>
     <string name="sound_beep_beep">بیپ بیپ</string>
     <string name="sound_cuckoo">کو کو</string>
     <string name="sound_casio">کاسیو</string>
-    <string name="volume">بلندی بوق</string>
+    <string name="volume">بلندی زنگ</string>
     <string name="battery">بدون محدودیت باتری</string>
     <string name="about">درباره</string>
     <string name="about_title">درباره</string>
     <string name="about_body">HourBeep یک زنگ کوتاه ساعتی است که به سبک ساعت‌های کلاسیک کاسیو طراحی شده است.\n\nسازنده\nعلی حسین‌زاده\n\nامکانات\n• پخش یک صدای کوتاه در رأس هر ساعت\n• امکان تعیین ساعات سکوت؛ ابتدا و انتهای بازه نیز خاموش می‌مانند\n• انتخاب میان صداهای نرم، بیپ بیپ، کوکو، یا ضبط واقعی ساعت کاسیو\n• تنظیم مستقل بلندی صدا که تنها بر همین برنامه اثر می‌گذارد\n\nحریم خصوصی\n• هیچ مجوزی برای دسترسی به شبکه درخواست نمی‌شود\n• بدون تبلیغات، بدون جمع‌آوری آمار، و بدون حساب کاربری\n• هیچ داده‌ای از دستگاه ارسال نمی‌شود\n• متن کامل برنامه با مجوز GNU GPL نسخه ۳ منتشر شده است</string>
+    <string name="language">زبان</string>
+    <string name="language_title">زبان</string>
+    <string name="language_system">پیش‌فرض سیستم</string>
+    <string name="language_en">English</string>
+    <string name="language_fa">فارسی</string>
 </resources>
