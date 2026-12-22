@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#101C14"/>
+  <circle cx="256" cy="256" r="200" fill="none" stroke="#E2B657" stroke-width="28"/>
+  <circle cx="256" cy="72" r="10" fill="#F2E6C8"/>
+  <circle cx="440" cy="256" r="10" fill="#F2E6C8"/>
+  <circle cx="256" cy="440" r="10" fill="#F2E6C8"/>
+  <circle cx="72" cy="256" r="10" fill="#F2E6C8"/>
+  <line x1="256" y1="256" x2="256" y2="110" stroke="#F2E6C8" stroke-width="14" stroke-linecap="round"/>
+  <line x1="256" y1="256" x2="380" y2="256" stroke="#E2B657" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="14" fill="#E2B657"/>
+  <text x="150" y="200" fill="#E2B657" font-size="52" font-family="Georgia, serif" font-style="italic" transform="rotate(-35 150 200)">hour</text>
+  <text x="300" y="360" fill="#E2B657" font-size="52" font-family="Georgia, serif" font-style="italic" transform="rotate(25 300 360)">beep</text>
+</svg>

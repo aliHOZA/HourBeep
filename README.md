@@ -20,14 +20,14 @@ The app stays free. If you want to support it:
 ## Screenshots
 
 <p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1amSyFok5xglKTnMPG6m1C136piiJyetX" width="160" alt="HourBeep logo — hour and beep on the dial" />
+  <img src="screenshots/logo.svg" width="160" alt="HourBeep logo — hour and beep on the dial" />
 </p>
 
 | Persian | English |
 | --- | --- |
-| <img src="https://drive.google.com/uc?export=view&id=19u37lCcYdKLtc4Vh9hNrIl2DpfKcbmxs" width="280" alt="HourBeep Persian" /> | <img src="https://drive.google.com/uc?export=view&id=1jL90J1TCVCLvZamPgTaa3PxkzJp3l3NX" width="280" alt="HourBeep English" /> |
+| <img src="screenshots/hourbeep-fa.jpg" width="280" alt="HourBeep Persian" /> | <img src="screenshots/hourbeep-en.jpg" width="280" alt="HourBeep English" /> |
 
-Branded assets (logo with **hour** / **beep** on the dial, screenshots, promo) are in the [Screenshots Drive folder](https://drive.google.com/drive/folders/1cfwK4oaoEpgMf5wloBIZ5Wy8q7SoGJyt).
+Photo screenshots live in `screenshots/` (`hourbeep-en.jpg`, `hourbeep-fa.jpg`, `logo.png`, `promo.png`). Add them to this repository if they are not present yet.
 
 ## Versions
 
@@ -40,7 +40,8 @@ Branded assets (logo with **hour** / **beep** on the dial, screenshots, promo) a
 - **1.5** (`v1.5`) changes the Application ID to `dev.hourbeep`. It does not update over 1.4.x installs.
 - **1.6** (`v1.6`) adds a formal About dialog with developer name, features, and privacy.
 - **1.6.1** (`v1.6.1`) removes the bottom hint text; details stay in About.
-- **1.7** (`v1.7`, current) adds an in-app language selector (system, English, Persian) with RTL/LTR.
+- **1.7** (`v1.7`) adds an in-app language selector (system, English, Persian) with RTL/LTR.
+- **1.7.1** (`v1.7.1`, current) uses the hour/beep dial as the launcher icon.
 
 The installable APK for each version is attached to that GitHub release. The private signing key is not in this repository. An APK you build and sign yourself will not update over a copy installed from the releases, unless you sign it with the same key.
 
@@ -57,4 +58,4 @@ The installable APK for each version is attached to that GitHub release. The pri
 
 There is no Gradle project. Use `build.sh` with the Android SDK (platform android-36 and build-tools 34.0.0).
 
-The script compiles resources, links them with Ogg and WAV left uncompressed, dexes with R8, then runs `zipalign`. It writes `unsigned.apk` (versionCode 4, versionName 1.7). Sign that file with your own key.
+The script compiles resources, links them with Ogg and WAV left uncompressed, dexes with R8, then runs `zipalign`. It writes `unsigned.apk` (versionCode 5, versionName 1.7.1). Sign that file with your own key.
