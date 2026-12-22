@@ -109,8 +109,8 @@
             android:id="@+id/volume"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
             android:max="100"
+            android:layout_marginTop="4dp"
             android:progressTint="#E2B657"
             android:thumbTint="#E2B657" />
 
@@ -160,6 +160,14 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:text="@string/battery"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/language"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/language"
             android:textAllCaps="false" />
 
         <Button
