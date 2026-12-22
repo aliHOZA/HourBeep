@@ -1,0 +1,1 @@
+In-app language: system default, English, or Persian. Persian is RTL; English is LTR.
