@@ -27,7 +27,7 @@ The app stays free. If you want to support it:
 | --- | --- |
 | <img src="screenshots/hourbeep-fa.jpg" width="280" alt="HourBeep Persian" /> | <img src="screenshots/hourbeep-en.jpg" width="280" alt="HourBeep English" /> |
 
-Photo screenshots live in `screenshots/` (`hourbeep-en.jpg`, `hourbeep-fa.jpg`, `logo.png`, `promo.png`). Add them to this repository if they are not present yet.
+Screenshots and branding assets are in `screenshots/` (`hourbeep-en.jpg`, `hourbeep-fa.jpg`, `logo.png`, `logo.svg`, `promo.png`).
 
 ## Versions
 
