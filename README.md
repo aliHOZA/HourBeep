@@ -17,6 +17,18 @@ The app stays free. If you want to support it:
 - [Liberapay](https://liberapay.com/HSNZDH)
 - [Open Collective](https://opencollective.com/hsnzdh)
 
+## Screenshots
+
+<p align="center">
+  <img src="https://drive.google.com/uc?export=view&id=1xziEZL5RwJfdqGyMTh7puS9auTu_5M3U" width="128" alt="HourBeep logo" />
+</p>
+
+| Persian | English |
+| --- | --- |
+| <img src="https://drive.google.com/uc?export=view&id=1o_OYqNE2mnzoZjEUloVkVD7N1w43fetU" width="280" alt="HourBeep Persian" /> | <img src="https://drive.google.com/uc?export=view&id=1gV2aeHpJh2qIUQTr7KVe7ZMhivnBQ3rj" width="280" alt="HourBeep English" /> |
+
+Files also live under `screenshots/` once you add the PNGs from the [Screenshots Drive folder](https://drive.google.com/drive/folders/1cfwK4oaoEpgMf5wloBIZ5Wy8q7SoGJyt).
+
 ## Versions
 
 - **1.0** (`v1.0`) is the first release: one soft beep, quiet hours, exact alarms.
