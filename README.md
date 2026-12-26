@@ -2,6 +2,8 @@
 
 A small Android hourly chime. One short sound at the top of each hour, with optional quiet hours. No network permission, no ads, no analytics.
 
+Install and update via [Obtainium](https://github.com/ImranR98/Obtainium) from this repository. Obtainium follows the APK attached to each GitHub release.
+
 Copyright (C) 2026 ali HOSSEINZADEH
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, version 3.
